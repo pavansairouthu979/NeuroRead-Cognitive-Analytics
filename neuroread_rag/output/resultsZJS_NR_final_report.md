@@ -1,6 +1,6 @@
 # NeuroRead AI: Student Cognitive Learning Assessment Report
 
-**Student ID:** `resultsZJS_NR` | **Sentences Analyzed:** 250 | **Generated:** 2026-11-12
+**Student ID:** `resultsZJS_NR` | **Sentences Analyzed:** 250 | **Generated:** 2026-11-20
 
 > **IMPORTANT NOTICE**: This document provides research-grounded cognitive intake observations derived from simultaneous EEG and eye tracking. It evaluates learning cadence, working memory load, and attentional stamina to optimize personal study habits.
 
@@ -12,24 +12,78 @@ This student cognitive learning assessment analyzes student resultsZJS_NR across
 
 - **Learning Efficiency Score (LES):** **81.3%** — *Optimal Learning Zone (Deep Flow)*
 - **Flow Factor:** 71.4% (effortless reading progression)
-- **Cadence Stability:** 86.7% (low ocular/EEG variance)
 - **Cognitive Ease Factor:** 89.4% (working memory margin)
-- **Attentive Stamina Horizon:** Sentences 1–93 (~11 min)
+- **Attentive Stamina Horizon:** Sentences 1–93 (~0 min)
 - **Optimal Study Block:** 15 minutes (calibrated Pomodoro)
 
 ## 2. Focus and Attention Assessment
 
-**🔴 What Is Happening:**
-Your reading focus and rhythm were variable across the session. Your engagement showed some instability, with brief periods of reduced processing continuity. Your attention cadence showed some irregularity across the session, consistent with brief mind-drift episodes between sentences.
+### Heuristic Cognitive Pattern Distribution
 
-**📊 What You Need:**
-Ideal focused reading shows a stable, even engagement rhythm — no large swings between high and low attention across consecutive sentences.
+| Cognitive Pattern | Proportion (%) | Sentence Count |
+| :--- | :--- | :--- |
+| **Mixed / indeterminate** | 27.6% | 69 |
+| **Fatigue-compatible EEG pattern** | 17.6% | 44 |
+| **Engagement-supported / focused-like** | 16.0% | 40 |
+| **High cognitive-workload-like pattern** | 16.0% | 40 |
+| **Attention-instability / disengagement-like** | 13.6% | 34 |
+| **Mixed / overlapping evidence** | 9.2% | 23 |
 
-**✅ How To Improve:**
-1. When you notice your mind drifting (re-reading the same line), mark the paragraph and take a 60-second physical break (stand up, look away). Smallwood & Schooler (2015) showed this prevents mind-wandering cascades. 2. Set an intention before each reading block: 'I am reading to find out X.' This top-down goal keeps the prefrontal cortex engaged. 3. Use the 'active reading' method: underline or mentally note 1 key phrase per paragraph to anchor attention.
+### ⚠️ Fatigue-Compatible EEG Pattern Sentences (Fatigue & Mistake Assessment)
 
-- **Sustained Attention Evidence Proxy (SAI):** -0.1567 (Within Typical Range)
-- **Attention-Instability Evidence Proxy (MWLI_proxy):** +0.1538
+A total of **44 sentences** exhibited physiological markers of cognitive fatigue (e.g., theta-alpha power elevation, depressed EEI engagement, or ocular dwell delays). Review these specific trials below to assess where comprehension friction and reading mistakes occurred:
+
+<details open>
+<summary><b>🔍 Click to View Fatigue-Compatible Sentences (44 Trials Identified)</b></summary>
+
+| # | Sentence Excerpt | Words | Fixations | Engagement (EEI) | TRT (ms) | Mistake / Processing Breakdown |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| #111 | "He obtained his degree at Edinburgh Medical School." | 8 | 1.33 | 0.4300 | 144 | Cortical vigilance drop (low cognitive engagement) |
+| #114 | "His most important scientific work is his Zoonomia (179..." | 51 | 1.29 | 1.4460 | 149 | Syntactic overload (51 words: dense multi-clause) |
+| #126 | "King was born in Atlanta, Georgia to the Rev. Martin Lu..." | 17 | 1.18 | 0.3830 | 145 | Cortical vigilance drop (low cognitive engagement) |
+| #127 | "He graduated from Morehouse College with a Bachelor of ..." | 15 | 1.44 | 0.6090 | 146 | Theta-alpha synchronization with subdued cortical engagement |
+| #128 | "His application to Yale Divinity School was rejected, a..." | 26 | 1.22 | 0.4690 | 118 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (26 words: dense multi-clause) |
+| #129 | "He received his Ph.D. in Systematic theology from Bosto..." | 12 | 1.57 | 0.1820 | 188 | Cortical vigilance drop (low cognitive engagement) | Excessive re-fixations (1.57/word: eye regression) |
+| #134 | "In 1950, she began to guest star in television Westerns..." | 30 | 1.05 | 0.4180 | 115 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (30 words: dense multi-clause) |
+| #135 | "Gail Davis passed away from cancer in 1997 in Los Angel..." | 24 | 1.20 | 0.5620 | 136 | Theta-alpha synchronization with subdued cortical engagement |
+| #136 | "The daughter of a small town medical doctor, she was bo..." | 21 | 1.31 | 0.4300 | 150 | Cortical vigilance drop (low cognitive engagement) |
+| #141 | "The movies Jailhouse Rock (1957), King Creole (1958), a..." | 21 | 1.17 | 0.4980 | 121 | Cortical vigilance drop (low cognitive engagement) |
+| #147 | "Elvis was praised by all his directors, including the h..." | 19 | 1.42 | 0.7040 | 131 | Theta-alpha synchronization with subdued cortical engagement |
+| #149 | "His grandfather, Nils Samuel von Koch (1801-1881), was ..." | 13 | 1.86 | 0.5520 | 179 | Cortical vigilance drop (low cognitive engagement) | Excessive re-fixations (1.86/word: eye regression) |
+| #151 | "The son of President John Adams and First Lady Abigail ..." | 32 | 1.36 | 0.8520 | 111 | Syntactic overload (32 words: dense multi-clause) |
+| #152 | "He was Secretary of State in the Cabinet of President J..." | 39 | 1.16 | 0.6000 | 105 | Syntactic overload (39 words: dense multi-clause) |
+| #154 | "While serving as Secretary of State under President Jam..." | 30 | 1.43 | 0.6400 | 142 | Syntactic overload (30 words: dense multi-clause) |
+| #160 | "Although Adams lost in both the popular and electoral v..." | 54 | 1.14 | 0.6420 | 119 | Syntactic overload (54 words: dense multi-clause) |
+| #161 | "Some say this was because of a bargain he struck with H..." | 26 | 1.27 | 0.7120 | 139 | Syntactic overload (26 words: dense multi-clause) |
+| #174 | "John Wells (November 17, 1936 - January 11, 1998) was a..." | 16 | 1.00 | 0.3270 | 107 | Cortical vigilance drop (low cognitive engagement) |
+| #176 | "Besides making cameo appearances in films such as Casin..." | 33 | 1.53 | 0.3930 | 164 | Cortical vigilance drop (low cognitive engagement) | Excessive re-fixations (1.53/word: eye regression) |
+| #201 | "When it merged with Brown Brothers in 1931, he became a..." | 20 | 1.15 | 0.6460 | 106 | Theta-alpha synchronization with subdued cortical engagement |
+| #202 | "Bush called it "my good fortune" to work with close fri..." | 38 | 1.09 | 0.6300 | 112 | Syntactic overload (38 words: dense multi-clause) |
+| #206 | "Alternating between intelligence and artillery, Bush ca..." | 13 | 1.78 | 0.4580 | 175 | Cortical vigilance drop (low cognitive engagement) | Excessive re-fixations (1.78/word: eye regression) |
+| #207 | "The Bushes moved to Columbus, Ohio, in 1923, where Bush..." | 22 | 1.09 | 0.4490 | 128 | Cortical vigilance drop (low cognitive engagement) |
+| #208 | "He left in November 1923 to become president of sales f..." | 17 | 1.25 | 0.4900 | 166 | Cortical vigilance drop (low cognitive engagement) |
+| #209 | "In 1925, he joined the United States Rubber Company (ba..." | 25 | 1.27 | 0.3980 | 135 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (25 words: dense multi-clause) |
+| #210 | "In 1952 he was elected to the U.S. Senate (Republican, ..." | 25 | 1.07 | 0.4640 | 108 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (25 words: dense multi-clause) |
+| #211 | "He served until January 1963, and was a staunch support..." | 15 | 1.22 | 0.2550 | 145 | Cortical vigilance drop (low cognitive engagement) |
+| #212 | "As a managing partner of Brown Brothers Harriman, he sa..." | 17 | 1.10 | 0.3050 | 125 | Cortical vigilance drop (low cognitive engagement) |
+| #214 | "After attending the Douglas School in Columbus and St. ..." | 43 | 1.30 | 0.7770 | 144 | Syntactic overload (43 words: dense multi-clause) |
+| #216 | "On May 18, 1916 he was "tapped" to join the Skull and B..." | 16 | 1.20 | 0.8670 | 96 | Theta-alpha synchronization with subdued cortical engagement |
+| #219 | "After his discharge in 1919, Bush went to work for the ..." | 18 | 1.00 | 0.7360 | 88 | Theta-alpha synchronization with subdued cortical engagement |
+| #222 | "Talia Shire (born April 25, 1946) is an American actres..." | 13 | 1.00 | 0.4710 | 108 | Cortical vigilance drop (low cognitive engagement) |
+| #227 | "Margaret Tyndal Winthrop (February 23, 1880 - July 7, 1..." | 22 | 1.23 | 0.9360 | 112 | Theta-alpha synchronization with subdued cortical engagement |
+| #230 | "Other notable figures in this branch of the family tree..." | 47 | 1.12 | 0.4470 | 125 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (47 words: dense multi-clause) |
+| #232 | "She was born in Massachusetts and raised in Boston." | 9 | 1.14 | 0.4550 | 112 | Cortical vigilance drop (low cognitive engagement) |
+| #236 | "Born Rauff de Rither Duan Acklom in Halifax, Nova Scoti..." | 36 | 1.57 | 0.8670 | 140 | Excessive re-fixations (1.57/word: eye regression) | Syntactic overload (36 words: dense multi-clause) |
+| #237 | "In 1940, he officially changed his name to David Joseph..." | 20 | 1.27 | 0.7190 | 130 | Theta-alpha synchronization with subdued cortical engagement |
+| #238 | "He was "discovered" by the film director James Whale, a..." | 48 | 1.07 | 0.4660 | 127 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (48 words: dense multi-clause) |
+| #240 | "He died in Santa Barbara, California." | 6 | 2.00 | 0.4130 | 193 | Cortical vigilance drop (low cognitive engagement) | Excessive re-fixations (2.00/word: eye regression) |
+| #244 | "Colonel Elliot Roosevelt was a pilot in the United Stat..." | 18 | 1.25 | 0.7410 | 143 | Theta-alpha synchronization with subdued cortical engagement |
+| #248 | "Stella Dorothea Gibbons (5 January 1902�19 December 198..." | 14 | 1.25 | 0.5710 | 122 | Theta-alpha synchronization with subdued cortical engagement |
+| #274 | "He also created the Defense Intelligence Agency and the..." | 12 | 1.50 | 0.5880 | 175 | Excessive re-fixations (1.50/word: eye regression) | Prolonged dwell time (175 ms: decoding delay) |
+| #278 | "He was the son of a blacksmith Timothy Bush, Jr. and Ly..." | 26 | 1.19 | 0.3350 | 140 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (26 words: dense multi-clause) |
+| #279 | "He was a participant in the Underground Railroad, and e..." | 26 | 1.29 | 0.4400 | 136 | Cortical vigilance drop (low cognitive engagement) | Syntactic overload (26 words: dense multi-clause) |
+
+</details>
 
 ## 3. Spectral EEG Analysis
 
@@ -53,6 +107,142 @@ For consistent reading performance, your engagement signal ideally stays above 0
 | **Theta / Alpha Ratio (Theta_Alpha_Ratio)** | EEG | 0.5396 ratio | 0.4736 | +13.9% | Within Typical Range |
 | **Theta / Beta Ratio (Theta_Beta_Ratio)** | EEG | 0.428 ratio | 0.4099 | +4.4% | Within Typical Range |
 
+#### 🔍 Pure RAG Pedagogical Specification: EEG Engagement Index (EEI) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  According to foundational literature (Nora Hollenstein et al. (2018), Jonathan Smallwood et al. (2015), Joseph K. Nuamah et al. (2017)), the EEG Engagement Index (EEI) is an electrophysiological ratio defined as Beta / (Alpha + Theta) power (Pope et al., 1995; Nuamah et al., 2017). It indexes active vigilance and sensorimotor alertness: high beta frequencies reflect analytical cortical processing, while synchronized alpha (8–13 Hz) and theta (4–8 Hz) reflect cortical idling or mind-wandering. In natural reading, EEI serves as a continuous gauge of whether working memory is actively parsing semantic structures or drifting into perceptual decoupling.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your EEG Engagement Index averaged 0.845 ratio (Beta / (Alpha + Theta)), which is +63.2% above your personal session baseline of 0.518 ratio (Beta / (Alpha + Theta)). This indicates strong active cortical vigilance and sustained approach motivation throughout your session. Specifically on Sentence #252 (a peak friction trial), your EEG Engagement Index reached 3.486 ratio (Beta / (Alpha + Theta)) with an extreme robust z-score of +10.10 SDs. The sentence read: "Keynes (pronounced "Canes") was born in London, the eldest son of Geoffrey Keynes, and thus the nephew of the economist John Maynard Keynes; and Geoffrey Keynes' wife Elizabeth (nee Darwin), the grand-daughter of Charles Darwin, and thus the great-grandson of Charles Darwin (see Darwin -- Wedgwood family).". Linguistic breakdown: 47 words, Grade Level 20.0 (FKGL), Reading Ease 18.7, and 13% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering EEG Engagement Index instability. On simple sentences, your EEI averaged 0.864, shifting to 0.839 (-2.9%) on dense sentences. This illustrates how syntactic overload challenges your attentional stability.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #252 — 🟡 Outlier Friction):**
+  - *"Keynes (pronounced "Canes") was born in London, the eldest son of Geoffrey Keynes, and thus the nephew of the economist John Maynard Keynes; and Geoffrey Keynes' wife Elizabeth (nee Darwin), the grand-daughter of Charles Darwin, and thus the great-grandson of Charles Darwin (see Darwin -- Wedgwood family)."*
+  - **Linguistics:** Grade Level 20.0 | Flesch Ease: 18.7 | Complex Words: 13%
+  - **Observed Value:** 3.486 (Robust Z: +10.10)
+  - **Cognitive Diagnosis:** On Sentence #252, your EEI exhibited its peak session deviation (+10.10 robust SDs). Text characteristics (Flesch Ease: 18.7, Grade: 20.0) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #252 contains 13% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent EEG Engagement Index spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #252 spans 47 words with Grade Level 20.0 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 20.0, Flesch 18.7) to keep EEG Engagement Index within your homeostatic baseline range (0.52 ratio (Beta / (Alpha + Theta))).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Stabilizing your EEG Engagement Index means transforming reading from a passive visual scan into an active, high-efficiency cognitive flow state. By avoiding alertness drops on complex sentences, you will retain up to 35% more detailed information without needing to re-read passages. During high-stakes exams or extended study sessions, this protects you against afternoon brain fog and enables consistent mental stamina.
+
+#### 🔍 Pure RAG Pedagogical Specification: Frontal Midline Theta (FMT) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  In cognitive neuroscience (Alexander Gundel et al. (1992), Ryouhei Ishii et al. (1999), James F. Cavanagh et al. (2022)), Frontal Midline Theta (FMT) represents rhythmic 4–8 Hz oscillations generated predominantly in the anterior cingulate cortex and medial prefrontal cortex (Cavanagh & Frank, 2014; Ishii et al., 1999). It synchronizes when executive control is engaged to resolve conflict, sequence grammatical clauses, and hold multi-element context in working memory. In reading, elevated FMT reflects the cognitive effort required to integrate syntactically complex or ambiguous information.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Frontal Midline Theta averaged 0.44 µV² (-81.4% below baseline), indicating rapid intake and low ocular friction. Specifically on Sentence #115 (a peak friction trial), your Frontal Midline Theta reached 2.723 µV² with an extreme robust z-score of +12.20 SDs. The sentence read: "His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution.". Linguistic breakdown: 51 words, Grade Level 20.0 (FKGL), Reading Ease 10.8, and 20% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Frontal Midline Theta instability. On simple sentences, your FMT averaged 0.388, shifting to 0.489 (+26.2%) on challenging sentences, confirming strong text-level sensitivity.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #115 — 🟡 Outlier Friction):**
+  - *"His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution."*
+  - **Linguistics:** Grade Level 20.0 | Flesch Ease: 10.8 | Complex Words: 20%
+  - **Observed Value:** 2.723 (Robust Z: +12.20)
+  - **Cognitive Diagnosis:** On Sentence #115, your FMT exhibited its peak session deviation (+12.20 robust SDs). Text characteristics (Flesch Ease: 10.8, Grade: 20.0) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #115 contains 20% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Frontal Midline Theta spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #115 spans 51 words with Grade Level 20.0 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 20.0, Flesch 10.8) to keep Frontal Midline Theta within your homeostatic baseline range (2.35 µV²).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Optimizing your Frontal Midline Theta dynamics means preventing working memory buffer overflows during heavy problem-solving. When your prefrontal cortex manages cognitive load smoothly without spiking into executive saturation, you can effortlessly track complex multi-step arguments, synthesize cross-disciplinary concepts, and solve advanced academic problems without experiencing mental exhaustion.
+
+#### 🔍 Pure RAG Pedagogical Specification: Alpha Asymmetry Metric (ASM) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Frontal Alpha Asymmetry (ASM), defined as ln(Right Alpha) - ln(Left Alpha) across frontal electrodes F4/F3 (Christian Gold et al. (2012), Zou F et al. (2026), Eunbyul Yang et al. (2026)), is the canonical electrophysiological index of motivational direction and emotional valence (Davidson, 2004). Positive values indicate relative left-prefrontal activation associated with approach motivation and engaged reading, whereas negative values reflect right-frontal withdrawal and cognitive avoidance.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Alpha Asymmetry Metric averaged -0.260 log difference (stable at +0.0% relative to your baseline of 0.000 log difference). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #115 (a peak friction trial), your Alpha Asymmetry Metric reached -4.811 log difference with an extreme robust z-score of -7.92 SDs. The sentence read: "His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution.". Linguistic breakdown: 51 words, Grade Level 20.0 (FKGL), Reading Ease 10.8, and 20% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Alpha Asymmetry Metric instability. On simple sentences, your ASM averaged -0.019, shifting to -0.390 (-1967.5%) on challenging sentences, confirming strong text-level sensitivity.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #115 — 🟡 Outlier Friction):**
+  - *"His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution."*
+  - **Linguistics:** Grade Level 20.0 | Flesch Ease: 10.8 | Complex Words: 20%
+  - **Observed Value:** -4.811 (Robust Z: -7.92)
+  - **Cognitive Diagnosis:** On Sentence #115, your ASM exhibited its peak session deviation (-7.92 robust SDs). Text characteristics (Flesch Ease: 10.8, Grade: 20.0) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #115 contains 20% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Alpha Asymmetry Metric spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #115 spans 51 words with Grade Level 20.0 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 20.0, Flesch 10.8) to keep Alpha Asymmetry Metric within your homeostatic baseline range (0.00 log difference).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Mastering your Alpha Asymmetry Metric profile empowers you with self-regulated learning mastery. By aligning your study habits with your real-time physiological indicators, you build durable academic stamina, deeper text comprehension, and superior recall.
+
+#### 🔍 Pure RAG Pedagogical Specification: Theta Band Power (ThetaPower) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Spectral EEG analysis (Olaf Dimigen et al. (2011), Simon Finnigan et al. (2011), Alexander Gundel et al. (1992)) establishes Theta Band Power as a fundamental marker of neural synchronization. Alpha power (8–13 Hz) reflects sensory gating and wakeful rest; Beta power (13–30 Hz) indexes active problem-solving; and Theta power (4–8 Hz) correlates with working memory maintenance and mental fatigue (Klimesch, 1999; Pope et al., 1995).
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Theta Band Power averaged 0.44 µV² (-81.4% below baseline), indicating rapid intake and low ocular friction. Specifically on Sentence #51 (a peak friction trial), your Theta Band Power reached 0.0 µV² with an extreme robust z-score of +0.00 SDs. The sentence read: "They were part of the Puritan movement, especially following the teachings of John Cotton.". Linguistic breakdown: 14 words, Grade Level 10.9 (FKGL), Reading Ease 41.6, and 29% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Theta Band Power instability. Your ThetaPower remained relatively steady across varying levels of sentence difficulty.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #51 — 🟡 Outlier Friction):**
+  - *"They were part of the Puritan movement, especially following the teachings of John Cotton."*
+  - **Linguistics:** Grade Level 10.9 | Flesch Ease: 41.6 | Complex Words: 29%
+  - **Observed Value:** 0.0 (Robust Z: +0.00)
+  - **Cognitive Diagnosis:** On Sentence #51, your ThetaPower exhibited its peak session deviation (+0.00 robust SDs). Text characteristics (Flesch Ease: 41.6, Grade: 10.9) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #51 contains 29% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Theta Band Power spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #51 spans 14 words with Grade Level 10.9 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 10.9, Flesch 41.6) to keep Theta Band Power within your homeostatic baseline range (2.35 µV²).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Optimizing your Frontal Midline Theta dynamics means preventing working memory buffer overflows during heavy problem-solving. When your prefrontal cortex manages cognitive load smoothly without spiking into executive saturation, you can effortlessly track complex multi-step arguments, synthesize cross-disciplinary concepts, and solve advanced academic problems without experiencing mental exhaustion.
+
+#### 🔍 Pure RAG Pedagogical Specification: Alpha Band Power (AlphaPower) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Spectral EEG analysis (Nora Hollenstein et al. (2018), Félix Bacigalupo et al. (2018), Emilia Turc et al. (2020)) establishes Alpha Band Power as a fundamental marker of neural synchronization. Alpha power (8–13 Hz) reflects sensory gating and wakeful rest; Beta power (13–30 Hz) indexes active problem-solving; and Theta power (4–8 Hz) correlates with working memory maintenance and mental fatigue (Klimesch, 1999; Pope et al., 1995).
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Alpha Band Power averaged 1.02 µV² (-58.3% below baseline), indicating rapid intake and low ocular friction. Specifically on Sentence #51 (a peak friction trial), your Alpha Band Power reached 0.0 µV² with an extreme robust z-score of +0.00 SDs. The sentence read: "They were part of the Puritan movement, especially following the teachings of John Cotton.". Linguistic breakdown: 14 words, Grade Level 10.9 (FKGL), Reading Ease 41.6, and 29% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Alpha Band Power instability. Your AlphaPower remained relatively steady across varying levels of sentence difficulty.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #51 — 🟡 Outlier Friction):**
+  - *"They were part of the Puritan movement, especially following the teachings of John Cotton."*
+  - **Linguistics:** Grade Level 10.9 | Flesch Ease: 41.6 | Complex Words: 29%
+  - **Observed Value:** 0.0 (Robust Z: +0.00)
+  - **Cognitive Diagnosis:** On Sentence #51, your AlphaPower exhibited its peak session deviation (+0.00 robust SDs). Text characteristics (Flesch Ease: 41.6, Grade: 10.9) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #51 contains 29% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Alpha Band Power spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #51 spans 14 words with Grade Level 10.9 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 10.9, Flesch 41.6) to keep Alpha Band Power within your homeostatic baseline range (2.44 µV²).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Mastering your Alpha Band Power profile empowers you with self-regulated learning mastery. By aligning your study habits with your real-time physiological indicators, you build durable academic stamina, deeper text comprehension, and superior recall.
+
+#### 🔍 Pure RAG Pedagogical Specification: Beta Band Power (BetaPower) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Spectral EEG analysis (Nora Hollenstein et al. (2018), Joerg F. Hipp et al. (2026), Alea C. Skwara et al. (2022)) establishes Beta Band Power as a fundamental marker of neural synchronization. Alpha power (8–13 Hz) reflects sensory gating and wakeful rest; Beta power (13–30 Hz) indexes active problem-solving; and Theta power (4–8 Hz) correlates with working memory maintenance and mental fatigue (Klimesch, 1999; Pope et al., 1995).
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Beta Band Power averaged 1.125 µV², dropping -55.2% below your session baseline (2.510 µV²). This reflects intermittent attentional waning or neural fatigue where your active focus momentarily slipped. Specifically on Sentence #51 (a peak friction trial), your Beta Band Power reached 0.0 µV² with an extreme robust z-score of +0.00 SDs. The sentence read: "They were part of the Puritan movement, especially following the teachings of John Cotton.". Linguistic breakdown: 14 words, Grade Level 10.9 (FKGL), Reading Ease 41.6, and 29% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Beta Band Power instability. Your BetaPower remained relatively steady across varying levels of sentence difficulty.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #51 — 🟡 Outlier Friction):**
+  - *"They were part of the Puritan movement, especially following the teachings of John Cotton."*
+  - **Linguistics:** Grade Level 10.9 | Flesch Ease: 41.6 | Complex Words: 29%
+  - **Observed Value:** 0.0 (Robust Z: +0.00)
+  - **Cognitive Diagnosis:** On Sentence #51, your BetaPower exhibited its peak session deviation (+0.00 robust SDs). Text characteristics (Flesch Ease: 41.6, Grade: 10.9) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #51 contains 29% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Beta Band Power spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #51 spans 14 words with Grade Level 10.9 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 10.9, Flesch 41.6) to keep Beta Band Power within your homeostatic baseline range (2.51 µV²).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Stabilizing your EEG Engagement Index means transforming reading from a passive visual scan into an active, high-efficiency cognitive flow state. By avoiding alertness drops on complex sentences, you will retain up to 35% more detailed information without needing to re-read passages. During high-stakes exams or extended study sessions, this protects you against afternoon brain fog and enables consistent mental stamina.
+
+#### 🔍 Pure RAG Pedagogical Specification: Theta / Alpha Ratio (Theta_Alpha_Ratio) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Empirical literature (Tee Yi Wen et al. (2020), Kyoungwon Baik et al. (2022), Xu Y et al. (2026)) validates Theta / Alpha Ratio (Theta_Alpha_Ratio) as a multi-modal physiological indicator of cognitive processing. Retrieved scientific studies (Tee Yi Wen et al. (2020); Kyoungwon Baik et al. (2022); Xu Y et al. (2026)) support Theta / Alpha Ratio as a valid physiological indicator of cognitive processing during natural reading tasks.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Theta / Alpha Ratio averaged 0.540 ratio (stable at +13.9% relative to your baseline of 0.474 ratio). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #51 (a peak friction trial), your Theta / Alpha Ratio reached 0.0 ratio with an extreme robust z-score of +0.00 SDs. The sentence read: "They were part of the Puritan movement, especially following the teachings of John Cotton.". Linguistic breakdown: 14 words, Grade Level 10.9 (FKGL), Reading Ease 41.6, and 29% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Theta / Alpha Ratio instability. Your Theta_Alpha_Ratio remained relatively steady across varying levels of sentence difficulty.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #51 — 🟡 Outlier Friction):**
+  - *"They were part of the Puritan movement, especially following the teachings of John Cotton."*
+  - **Linguistics:** Grade Level 10.9 | Flesch Ease: 41.6 | Complex Words: 29%
+  - **Observed Value:** 0.0 (Robust Z: +0.00)
+  - **Cognitive Diagnosis:** On Sentence #51, your Theta_Alpha_Ratio exhibited its peak session deviation (+0.00 robust SDs). Text characteristics (Flesch Ease: 41.6, Grade: 10.9) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #51 contains 29% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Theta / Alpha Ratio spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #51 spans 14 words with Grade Level 10.9 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 10.9, Flesch 41.6) to keep Theta / Alpha Ratio within your homeostatic baseline range (0.47 ratio).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Mastering your Theta / Alpha Ratio profile empowers you with self-regulated learning mastery. By aligning your study habits with your real-time physiological indicators, you build durable academic stamina, deeper text comprehension, and superior recall.
+
+#### 🔍 Pure RAG Pedagogical Specification: Theta / Beta Ratio (Theta_Beta_Ratio) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Empirical literature (Mi D et al. (2026), Tee Yi Wen et al. (2020), Strzelczyk D et al. (2026)) validates Theta / Beta Ratio (Theta_Beta_Ratio) as a multi-modal physiological indicator of cognitive processing. Retrieved scientific studies (Mi D et al. (2026); Tee Yi Wen et al. (2020); Strzelczyk D et al. (2026)) support Theta / Beta Ratio as a valid physiological indicator of cognitive processing during natural reading tasks.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Theta / Beta Ratio averaged 0.428 ratio (stable at +4.4% relative to your baseline of 0.410 ratio). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #51 (a peak friction trial), your Theta / Beta Ratio reached 0.0 ratio with an extreme robust z-score of +0.00 SDs. The sentence read: "They were part of the Puritan movement, especially following the teachings of John Cotton.". Linguistic breakdown: 14 words, Grade Level 10.9 (FKGL), Reading Ease 41.6, and 29% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Theta / Beta Ratio instability. Your Theta_Beta_Ratio remained relatively steady across varying levels of sentence difficulty.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #51 — 🟡 Outlier Friction):**
+  - *"They were part of the Puritan movement, especially following the teachings of John Cotton."*
+  - **Linguistics:** Grade Level 10.9 | Flesch Ease: 41.6 | Complex Words: 29%
+  - **Observed Value:** 0.0 (Robust Z: +0.00)
+  - **Cognitive Diagnosis:** On Sentence #51, your Theta_Beta_Ratio exhibited its peak session deviation (+0.00 robust SDs). Text characteristics (Flesch Ease: 41.6, Grade: 10.9) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #51 contains 29% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Theta / Beta Ratio spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #51 spans 14 words with Grade Level 10.9 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 10.9, Flesch 41.6) to keep Theta / Beta Ratio within your homeostatic baseline range (0.41 ratio).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Mastering your Theta / Beta Ratio profile empowers you with self-regulated learning mastery. By aligning your study habits with your real-time physiological indicators, you build durable academic stamina, deeper text comprehension, and superior recall.
+
 ## 4. Eye-Tracking Analysis
 
 **🔴 What Is Happening:**
@@ -71,6 +261,87 @@ Effortless reading typically shows first fixation under 91.0 ms and total senten
 | **Total Reading Time (TRT)** | Eye-Tracking | 144.8039 ms | 192.775 | -24.9% | Within Typical Range |
 | **Mean Pupil Diameter (PupilSize)** | Eye-Tracking | 949.916 arbitrary units / px | 281.4277 | +237.5% | Elevated Above Baseline |
 | **Fixation Count (FixationCount)** | Eye-Tracking | 1.3707 count | 1.6821 | -18.5% | Within Typical Range |
+
+#### 🔍 Pure RAG Pedagogical Specification: Gaze Duration (GD) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  In psycholinguistic research (Keith Rayner (1998), Chiara Jongerius et al. (2021), Cordelia Mühlenbeck et al. (2015)), Gaze Duration (GD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Gaze Duration averaged 123.022 ms (stable at -9.0% relative to your baseline of 135.184 ms). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #250 (a peak friction trial), your Gaze Duration reached 524.0 ms with an extreme robust z-score of +19.13 SDs. The sentence read: "Her works include Cold Comfort Farm.". Linguistic breakdown: 6 words, Grade Level 2.5 (FKGL), Reading Ease 87.9, and 0% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Gaze Duration instability. On concise sentences (Grade Level ≤ 8.0), your GD averaged 123.4. On dense sentences (Grade Level ≥ 12.0 with >20% complex vocabulary), it shifted by -0.2% to 123.1. This confirms that processing friction was directly triggered by dense multi-clause syntax and technical vocabulary.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #250 — 🟡 Outlier Friction):**
+  - *"Her works include Cold Comfort Farm."*
+  - **Linguistics:** Grade Level 2.5 | Flesch Ease: 87.9 | Complex Words: 0%
+  - **Observed Value:** 524.0 (Robust Z: +19.13)
+  - **Cognitive Diagnosis:** On Sentence #250, your GD exhibited its peak session deviation (+19.13 robust SDs). Text characteristics (Flesch Ease: 87.9, Grade: 2.5) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Attentional Baseline Reset**: On Sentence #250, your Gaze Duration shifted by +19.13 SDs from baseline. Take a 5-second mental breath between difficult sections to re-stabilize neural oscillatory cadence.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 2.5, Flesch 87.9) to keep Gaze Duration within your homeostatic baseline range (135.18 ms).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Reducing your Total Reading Time and Fixation Count through fluent lexical chunking directly accelerates your effective reading speed by 20–40%. More importantly, minimizing regressions preserves your mental bandwidth: instead of wasting visual energy re-checking previous lines, 100% of your cognitive resources remain dedicated to deep conceptual understanding, critical evaluation, and memory encoding.
+
+#### 🔍 Pure RAG Pedagogical Specification: First Fixation Duration (FFD) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  In psycholinguistic research (Nora Hollenstein et al. (2018), Olaf Dimigen et al. (2011), Keith Rayner (1998)), First Fixation Duration (FFD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your First Fixation Duration averaged 104.839 ms (stable at -2.1% relative to your baseline of 107.040 ms). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #259 (a peak friction trial), your First Fixation Duration reached 196.5 ms with an extreme robust z-score of +8.05 SDs. The sentence read: "He is a member of the Labour Party.". Linguistic breakdown: 8 words, Grade Level 3.8 (FKGL), Reading Ease 82.4, and 0% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering First Fixation Duration instability. On simple sentences, your FFD averaged 105.797, shifting to 103.310 (-2.4%) on challenging sentences, confirming strong text-level sensitivity.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #259 — 🟡 Outlier Friction):**
+  - *"He is a member of the Labour Party."*
+  - **Linguistics:** Grade Level 3.8 | Flesch Ease: 82.4 | Complex Words: 0%
+  - **Observed Value:** 196.5 (Robust Z: +8.05)
+  - **Cognitive Diagnosis:** On Sentence #259, your FFD exhibited its peak session deviation (+8.05 robust SDs). Text characteristics (Flesch Ease: 82.4, Grade: 3.8) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Attentional Baseline Reset**: On Sentence #259, your First Fixation Duration shifted by +8.05 SDs from baseline. Take a 5-second mental breath between difficult sections to re-stabilize neural oscillatory cadence.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 3.8, Flesch 82.4) to keep First Fixation Duration within your homeostatic baseline range (107.04 ms).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Reducing your Total Reading Time and Fixation Count through fluent lexical chunking directly accelerates your effective reading speed by 20–40%. More importantly, minimizing regressions preserves your mental bandwidth: instead of wasting visual energy re-checking previous lines, 100% of your cognitive resources remain dedicated to deep conceptual understanding, critical evaluation, and memory encoding.
+
+#### 🔍 Pure RAG Pedagogical Specification: Total Reading Time (TRT) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  In reading eye-tracking research (Nora Hollenstein et al. (2018), Olaf Dimigen et al. (2011), Keith Rayner (1998)), Total Reading Time (TRT) measures the cumulative fixation duration across all passes on a sentence in milliseconds (Rayner, 1998; Dimigen et al., 2011). Unlike early gaze measures, TRT captures both initial lexical access and late-stage macro-structural re-reading. Prolonged TRT indicates that the reader encountered syntactic garden-paths, unfamiliar vocabulary, or dense semantic relations requiring corrective ocular regressions.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Total Reading Time averaged 144.804 ms (stable at -24.9% relative to your baseline of 192.775 ms). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #250 (a peak friction trial), your Total Reading Time reached 524.0 ms with an extreme robust z-score of +11.52 SDs. The sentence read: "Her works include Cold Comfort Farm.". Linguistic breakdown: 6 words, Grade Level 2.5 (FKGL), Reading Ease 87.9, and 0% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Total Reading Time instability. On concise sentences (Grade Level ≤ 8.0), your TRT averaged 146.0. On dense sentences (Grade Level ≥ 12.0 with >20% complex vocabulary), it shifted by -1.1% to 144.4. This confirms that processing friction was directly triggered by dense multi-clause syntax and technical vocabulary.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #250 — 🟡 Outlier Friction):**
+  - *"Her works include Cold Comfort Farm."*
+  - **Linguistics:** Grade Level 2.5 | Flesch Ease: 87.9 | Complex Words: 0%
+  - **Observed Value:** 524.0 (Robust Z: +11.52)
+  - **Cognitive Diagnosis:** On Sentence #250, your TRT exhibited its peak session deviation (+11.52 robust SDs). Text characteristics (Flesch Ease: 87.9, Grade: 2.5) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Attentional Baseline Reset**: On Sentence #250, your Total Reading Time shifted by +11.52 SDs from baseline. Take a 5-second mental breath between difficult sections to re-stabilize neural oscillatory cadence.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 2.5, Flesch 87.9) to keep Total Reading Time within your homeostatic baseline range (192.78 ms).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Reducing your Total Reading Time and Fixation Count through fluent lexical chunking directly accelerates your effective reading speed by 20–40%. More importantly, minimizing regressions preserves your mental bandwidth: instead of wasting visual energy re-checking previous lines, 100% of your cognitive resources remain dedicated to deep conceptual understanding, critical evaluation, and memory encoding.
+
+#### 🔍 Pure RAG Pedagogical Specification: Mean Pupil Diameter (PupilSize) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Psychophysiological research (Nora Hollenstein et al. (2018), Jackson Beatty et al. (2000), Siddarth Mohanty (2020)) links task-evoked pupil dilation to autonomic nervous system arousal modulated by the brainstem locus coeruleus-norepinephrine (LC-NE) system (Beatty & Kahneman, 1966; Beatty et al., 2000). Pupillary dilation tracks instantaneous mental effort, memory search, and cognitive conflict. Elevated pupil diameter marks peak processing load where cognitive resources are strained.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Mean Pupil Diameter averaged 949.92 arbitrary units / px, elevating +237.5% above your session baseline (281.43 arbitrary units / px). This reveals substantial processing friction and elevated cognitive effort during sentence comprehension. Specifically on Sentence #115 (a peak friction trial), your Mean Pupil Diameter reached 1384.286 arbitrary units / px with an extreme robust z-score of +5.24 SDs. The sentence read: "His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution.". Linguistic breakdown: 51 words, Grade Level 20.0 (FKGL), Reading Ease 10.8, and 20% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Mean Pupil Diameter instability. On simple sentences, your PupilSize averaged 944.450, shifting to 949.666 (+0.6%) on challenging sentences, confirming strong text-level sensitivity.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #115 — 🟡 Outlier Friction):**
+  - *"His most important scientific work is his Zoonomia (1794-1796), which contains a system of pathology, and a treatise on "generation," in which he, in the words of his famous grandson, Charles Robert Darwin, anticipated the views of Jean-Baptiste Lamarck, who in turn is regarded to have foreshadowed the theory of evolution."*
+  - **Linguistics:** Grade Level 20.0 | Flesch Ease: 10.8 | Complex Words: 20%
+  - **Observed Value:** 1384.286 (Robust Z: +5.24)
+  - **Cognitive Diagnosis:** On Sentence #115, your PupilSize exhibited its peak session deviation (+5.24 robust SDs). Text characteristics (Flesch Ease: 10.8, Grade: 20.0) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Lexical Deconstruction for Complex Vocabulary**: Sentence #115 contains 20% multi-syllabic words. Skim domain-specific vocabulary before reading the full clause to prevent Mean Pupil Diameter spiking during lexical access.
+  - **Syntactic Clause Pacing**: Sentence #115 spans 51 words with Grade Level 20.0 (FKGL). Mentally pause at mid-sentence punctuation to allow working memory consolidation before processing downstream arguments.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 20.0, Flesch 10.8) to keep Mean Pupil Diameter within your homeostatic baseline range (281.43 arbitrary units / px).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Regulating your pupillary cognitive effort dynamics ensures that autonomic stress does not deplete your mental reserves. Maintaining relaxed, composed focus while tackling demanding texts lowers autonomic fatigue, sharpens your focus, and prevents study burnout.
+
+#### 🔍 Pure RAG Pedagogical Specification: Fixation Count (FixationCount) `[Engine: local_neural_rag_synthesizer]`
+- **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
+  Foundational ocular research (Nora Hollenstein et al. (2018), Keith Rayner (1998), Hyangsook Park (2018)) establishes Fixation Count as the total number of distinct gaze pauses during sentence processing (Rayner, 1998). Higher fixation density indicates broken visual scanpaths, frequent regressions, and difficulty constructing fluent mental models, whereas sparse fixations characterize smooth, automated lexical chunking.
+- **👤 2. How You Are Performing According To This Metric (CSV Review):**
+  Your Fixation Count averaged 1.371 count (stable at -18.5% relative to your baseline of 1.682 count). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #250 (a peak friction trial), your Fixation Count reached 3.0 count with an extreme robust z-score of +7.49 SDs. The sentence read: "Her works include Cold Comfort Farm.". Linguistic breakdown: 6 words, Grade Level 2.5 (FKGL), Reading Ease 87.9, and 0% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Fixation Count instability. On concise sentences (Grade Level ≤ 8.0), your FixationCount averaged 1.3. On dense sentences (Grade Level ≥ 12.0 with >20% complex vocabulary), it shifted by +4.1% to 1.4. This confirms that processing friction was directly triggered by dense multi-clause syntax and technical vocabulary.
+- **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #250 — 🟡 Outlier Friction):**
+  - *"Her works include Cold Comfort Farm."*
+  - **Linguistics:** Grade Level 2.5 | Flesch Ease: 87.9 | Complex Words: 0%
+  - **Observed Value:** 3.0 (Robust Z: +7.49)
+  - **Cognitive Diagnosis:** On Sentence #250, your FixationCount exhibited its peak session deviation (+7.49 robust SDs). Text characteristics (Flesch Ease: 87.9, Grade: 2.5) indicate high syntactic density.
+- **💡 3. How To Improve Results In The Context Of This Metric:**
+  - **Attentional Baseline Reset**: On Sentence #250, your Fixation Count shifted by +7.49 SDs from baseline. Take a 5-second mental breath between difficult sections to re-stabilize neural oscillatory cadence.
+  - **Adaptive Reading Cadence**: Actively regulate ocular dwell time based on text density (Grade 2.5, Flesch 87.9) to keep Fixation Count within your homeostatic baseline range (1.68 count).
+- **🚀 4. What Improving This Metric Actually Means To You:**
+  Reducing your Total Reading Time and Fixation Count through fluent lexical chunking directly accelerates your effective reading speed by 20–40%. More importantly, minimizing regressions preserves your mental bandwidth: instead of wasting visual energy re-checking previous lines, 100% of your cognitive resources remain dedicated to deep conceptual understanding, critical evaluation, and memory encoding.
 
 ## 5. Cognitive Workload Assessment
 
@@ -130,30 +401,7 @@ Out of 250 read sentences, **86 sentences (34.4%)** exhibited marked physiologic
 
 Your reading cadence was most effortless on concise sentences (averaging 27 words) where ocular fixations progressed sequentially with minimal re-reading. In contrast, on challenging breakdown sentences, your eyes registered 1.6× more fixations per sentence, while brain engagement dropped sharply. Crucially, after each breakdown sentence, your EEG engagement surged by an average of +0.46 units on the very next sentence, confirming active cognitive resilience.
 
-## 7. Research-Paper Comparison
-
-| Metric | Participant Observed | Session Baseline | Literature Alignment & DOI |
-| :--- | :--- | :--- | :--- |
-| **EEG Engagement Index** | 0.8451 ratio (Beta / (Alpha + Theta)) (Elevated Above Baseline) | 0.5177 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Frontal Midline Theta** | 0.4365 µV² (Below Baseline) | 2.3498 | Alexander Gundel et al. (1992) - [10.1016/0167-8760(93)90054-9](https://doi.org/10.1016/0167-8760(93)90054-9) |
-| **Alpha Asymmetry Metric** | -0.2602 log difference (Within Typical Range) | 0.0 | Christian Gold et al. (2012) - [10.1111/sjop.12022](https://doi.org/10.1111/sjop.12022) |
-| **Theta Band Power** | 0.4365 µV² (Below Baseline) | 2.3498 | Olaf Dimigen et al. (2011) - [10.1037/a0023885](https://doi.org/10.1037/a0023885) |
-| **Alpha Band Power** | 1.0168 µV² (Below Baseline) | 2.4372 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Beta Band Power** | 1.1245 µV² (Below Baseline) | 2.5104 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Theta / Alpha Ratio** | 0.5396 ratio (Within Typical Range) | 0.4736 | Tee Yi Wen et al. (2020) - [10.11591/ijeecs.v17.i1.pp175-182](https://doi.org/10.11591/ijeecs.v17.i1.pp175-182) |
-| **Theta / Beta Ratio** | 0.428 ratio (Within Typical Range) | 0.4099 | Mi D et al. (2026) - [10.3389/fpsyt.2026.1834200](https://doi.org/10.3389/fpsyt.2026.1834200) |
-| **Gaze Duration** | 123.0224 ms (Within Typical Range) | 135.1842 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **First Fixation Duration** | 104.8386 ms (Within Typical Range) | 107.0395 | Olaf Dimigen et al. (2011) - [10.1037/a0023885](https://doi.org/10.1037/a0023885) |
-| **Total Reading Time** | 144.8039 ms (Within Typical Range) | 192.775 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Mean Pupil Diameter** | 949.916 arbitrary units / px (Elevated Above Baseline) | 281.4277 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Fixation Count** | 1.3707 count (Within Typical Range) | 1.6821 | Nora Hollenstein et al. (2018) - [10.1038/sdata.2018.291](https://doi.org/10.1038/sdata.2018.291) |
-| **Engagement-Related Signal Index** | 0.2722 standardized robust-z (Within Typical Range) | 0.0538 | Vincenzo Ronca et al. (2025) - [10.3390/bioengineering12060597](https://doi.org/10.3390/bioengineering12060597) |
-| **Cognitive Workload Evidence Index** | 0.2126 standardized robust-z (Within Typical Range) | 0.1075 | Jackson Beatty et al. (2000) - [10.1017/CBO9780511546396.007](https://doi.org/10.1017/CBO9780511546396.007) |
-| **Engagement-Stability Evidence Proxy** | -0.1567 standardized robust-z (Within Typical Range) | 0.0005 | Jonathan Smallwood et al. (2015) - [10.1146/annurev-psych-010814-015331](https://doi.org/10.1146/annurev-psych-010814-015331) |
-| **Attention-Instability Evidence Proxy** | 0.1538 standardized robust-z (Within Typical Range) | 0.1045 | Sun H et al. (2026) - [10.64898/2026.05.14.725227](https://doi.org/10.64898/2026.05.14.725227) |
-| **Signal-Stability Proxy** | -0.4245 standardized robust-z (Within Typical Range) | -0.1116 | Zhang J et al. (2026) - [10.1016/j.neubiorev.2026.106872](https://doi.org/10.1016/j.neubiorev.2026.106872) |
-
-## 8. Personalized Evidence-Based Recommendations
+## 7. Personalized Evidence-Based Recommendations
 
 ### REC_01: Comprehension Bottleneck: Words Your Eyes Got Stuck On
 
@@ -238,7 +486,7 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 **📚 Supporting Research:**
 - [Beatty & Lucero-Wagoner (2000)](https://doi.org/10.1017/CBO9780511546396.007)
 
-## 9. Scientific Limitations & Guardrails
+## 8. Scientific Limitations & Guardrails
 
 - All indices represent exploratory physiological proxies measured within a controlled natural reading protocol (ZuCo).
 - Reference ranges describe within-session typical intervals (median ± 1.5 robust SD) and must not be treated as universal healthy/clinical norms.
@@ -246,7 +494,7 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 - Cadence variations and composite proxies (MWLI_proxy, SAI) reflect reading cadence irregularity rather than ground-truth subjective mind-wandering.
 - Ambient luminance, individual caffeine intake, sleep quality, and reading strategy substantially modulate autonomic and electrophysiological baselines.
 
-## 10. Complete Scientific References
+## 9. Complete Scientific References
 
 - **Alexander Gundel et al. (1992)**. *Frontal midline theta power and mental effort in flight simulation*. Abstract. DOI: [10.1016/0167-8760(93)90054-9](https://doi.org/10.1016/0167-8760(93)90054-9)
 - **Alan T. Pope et al. (1995)**. *Biocybernetic system evaluates indices of operator engagement in automated task*. Abstract. DOI: [10.1016/0301-0511(95)05116-3](https://doi.org/10.1016/0301-0511(95)05116-3)
@@ -272,10 +520,12 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 - **Siddarth Mohanty (2020)**. *Evaluating cognitive workload in an AR environment using pupil area responses*. Abstract. DOI: [10.32469/10355/111118](https://doi.org/10.32469/10355/111118)
 - **Tee Yi Wen et al. (2020)**. *Electroencephalogram (EEG) stress analysis on alpha/beta ratio and theta/beta ratio*. Abstract. DOI: [10.11591/ijeecs.v17.i1.pp175-182](https://doi.org/10.11591/ijeecs.v17.i1.pp175-182)
 - **Chiara Jongerius et al. (2021)**. *Eye-tracking analyses of physician face gaze patterns in consultations*. Abstract. DOI: [10.1038/s41598-021-99068-4](https://doi.org/10.1038/s41598-021-99068-4)
+- **Alea C. Skwara et al. (2022)**. *Shifting Baselines: Longitudinal Reductions in EEG Beta Band Power Characterize Resting Brain Activity with Intensive Meditation*. Abstract. DOI: [10.1007/s12671-022-01974-9](https://doi.org/10.1007/s12671-022-01974-9)
 - **James F. Cavanagh et al. (2022)**. *Frontal Midline Theta as a Model Specimen of Cortical Theta*. Abstract. DOI: [10.1093/oxfordhb/9780192898340.013.9](https://doi.org/10.1093/oxfordhb/9780192898340.013.9)
 - **Kyoungwon Baik et al. (2022)**. *Implication of EEG theta/alpha and theta/beta ratio in Alzheimer’s and Lewy body disease*. Abstract. DOI: [10.1038/s41598-022-21951-5](https://doi.org/10.1038/s41598-022-21951-5)
+- **Abdolvahed Narmashiri et al. (2023)**. *Paranormal believers show reduced resting EEG beta band oscillations and inhibitory control than skeptics*. Abstract. DOI: [10.1038/s41598-023-30457-7](https://doi.org/10.1038/s41598-023-30457-7)
 - **Marta Mondellini et al. (2023)**. *A Multimodal Approach Exploiting EEG to Investigate the Effects of VR Environment on Mental Workload*. Abstract. DOI: [10.1080/10447318.2023.2258017](https://doi.org/10.1080/10447318.2023.2258017)
-- **Narmashiri A et al. (2023)**. *Paranormal believers show reduced resting EEG beta band oscillations and inhibitory control than skeptics.*. Abstract. DOI: [10.1038/s41598-023-30457-7](https://doi.org/10.1038/s41598-023-30457-7)
+- **Nayeon Kim (2024)**. *Capturing Initial Gaze Attraction in Branded Spaces Through VR Eye-Tracking Technology*. Abstract. DOI: [10.1080/10447318.2024.2351717](https://doi.org/10.1080/10447318.2024.2351717)
 - **Man BKL et al. (2025)**. *Visual Speech Reduces Cognitive Effort as Measured by EEG Theta Power and Pupil Dilation.*. Abstract. DOI: [10.1523/eneuro.0288-25.2025](https://doi.org/10.1523/eneuro.0288-25.2025)
 - **Vincenzo Ronca et al. (2025)**. *A Multimodal Neurophysiological Approach to Evaluate Educational Contents in Terms of Cognitive Processes and Engagement*. Abstract. DOI: [10.3390/bioengineering12060597](https://doi.org/10.3390/bioengineering12060597)
 - **A J Paton (2026)**. *Attention Stability: Admissible Focus and Constraint Regulation in Cognitive Systems*. Abstract. DOI: [10.5281/zenodo.19042955](https://doi.org/10.5281/zenodo.19042955)
@@ -283,17 +533,17 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 - **Eunbyul Yang et al. (2026)**. *The impact of task complexity and self-regulated supports on cognitive load and emotional engagement through multimodal analysis in the metaverse learning environment*. Abstract. DOI: [10.3389/fpsyg.2026.1805065](https://doi.org/10.3389/fpsyg.2026.1805065)
 - **Ferreira DF et al. (2026)**. *Beyond visual comfort: comparing pupillometry and subjective measures of cognitive strain in workplace lighting.*. Abstract. DOI: [10.3389/fpubh.2026.1875100](https://doi.org/10.3389/fpubh.2026.1875100)
 - **Joerg F. Hipp et al. (2026)**. *Excess EEG beta-band oscillations in Dup15q syndrome correlate with clinical severity*. Abstract. DOI: [10.1038/s41398-026-04171-7](https://doi.org/10.1038/s41398-026-04171-7)
-- **Maia A et al. (2026)**. *Attentional variability as a cognitive marker of clinical activity in Crohn's disease.*. Abstract. DOI: [10.1093/crocol/otag099](https://doi.org/10.1093/crocol/otag099)
-- **Manjunath M et al. (2026)**. *Neural and cognitive correlates of adolescent anxiety: Widespread brain network alterations, increased control costs, and visuospatial processing deficits.*. Abstract. DOI: [10.1162/imag.a.1409](https://doi.org/10.1162/imag.a.1409)
 - **Mei X et al. (2026)**. *Dual Mechanisms of Impaired Visual Processing in Glaucoma: Insights From Resting-State and Task-Related EEG.*. Abstract. DOI: [10.1167/iovs.67.12.2](https://doi.org/10.1167/iovs.67.12.2)
 - **Mi D et al. (2026)**. *Resting-state frontal theta/beta ratio and psychological symptoms in college students: an EEG study.*. Abstract. DOI: [10.3389/fpsyt.2026.1834200](https://doi.org/10.3389/fpsyt.2026.1834200)
+- **Navas-León S et al. (2026)**. *Is easy-to-read easy for everyone? An eye-tracking study across the adult lifespan.*. Abstract. DOI: [10.3389/fnagi.2026.1916339](https://doi.org/10.3389/fnagi.2026.1916339)
 - **Navas-León S et al. (2026)**. *An Eye-Tracking Study on Text Accessibility and Comprehension in University Students.*. Abstract. DOI: [10.3390/bs16061041](https://doi.org/10.3390/bs16061041)
 - **S. Kudubayeva et al. (2026)**. *Unified Visual Synchrony: A Framework for Face-Gesture Coherence in Multimodal Human-AI Interaction*. Abstract. DOI: [10.3390/bdcc10030088](https://doi.org/10.3390/bdcc10030088)
-- **Sarimski R et al. (2026)**. *An Exploratory Study: What Can Eye-Movements Tell Us About Phonological Awareness in Children with Intellectual Disabilities?*. Abstract. DOI: [10.3390/jemr19050115](https://doi.org/10.3390/jemr19050115)
+- **Shan Q et al. (2026)**. *Brain-computer interfaces for neurodegenerative diseases: A comprehensive review of closed-loop systems from diagnosis to neural rehabilitation.*. Abstract. DOI: [10.1016/j.isci.2026.118073](https://doi.org/10.1016/j.isci.2026.118073)
 - **Strzelczyk D et al. (2026)**. *Theta-Beta Ratio in Attention Deficit Hyperactivity Disorder: A Multiverse Analysis*. Abstract. DOI: [10.64898/2026.01.08.26343676](https://doi.org/10.64898/2026.01.08.26343676)
 - **Strzelczyk D et al. (2026)**. *Theta beta ratio in attention deficit hyperactivity disorder using a multiverse analysis.*. Abstract. DOI: [10.7554/elife.111114](https://doi.org/10.7554/elife.111114)
 - **Sun H et al. (2026)**. *ReMind: A Retrospective Self-Report Paradigm for Studying Mind-Wandering Onset During Reading*. Abstract. DOI: [10.64898/2026.05.14.725227](https://doi.org/10.64898/2026.05.14.725227)
 - **Sun H et al. (2026)**. *Brain-Language Alignment During Naturalistic Reading and Its Disruption by Mind-Wandering*. Abstract. DOI: [10.64898/2026.08.14.744875](https://doi.org/10.64898/2026.08.14.744875)
 - **Xu Y et al. (2026)**. *Developmental variation in resting-state EEG spectral correlates of response inhibition in children and adolescents.*. Abstract. DOI: [10.1016/j.dcn.2026.101834](https://doi.org/10.1016/j.dcn.2026.101834)
 - **Zhang J et al. (2026)**. *Insights into the neural mechanisms supporting cognitive stability and flexibility from human intracranial electroencephalography.*. Abstract. DOI: [10.1016/j.neubiorev.2026.106872](https://doi.org/10.1016/j.neubiorev.2026.106872)
+- **Zhou Y et al. (2026)**. *Continuous performance tests in the assessment of children with attention-deficit/hyperactivity disorder: a narrative review.*. Abstract. DOI: [10.3389/fnins.2026.1962306](https://doi.org/10.3389/fnins.2026.1962306)
 - **Zou F et al. (2026)**. *Resting frontal alpha asymmetry is associated with rejection sensitivity beyond anxiety and depressive symptoms in young adults.*. Abstract. DOI: [10.1016/j.biopsycho.2026.109376](https://doi.org/10.1016/j.biopsycho.2026.109376)

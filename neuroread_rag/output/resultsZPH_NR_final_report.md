@@ -1,6 +1,6 @@
 # NeuroRead AI: Student Cognitive Learning Assessment Report
 
-**Student ID:** `resultsZPH_NR` | **Sentences Analyzed:** 250 | **Generated:** 2026-11-18
+**Student ID:** `resultsZPH_NR` | **Sentences Analyzed:** 250 | **Generated:** 2026-11-20
 
 > **IMPORTANT NOTICE**: This document provides research-grounded cognitive intake observations derived from simultaneous EEG and eye tracking. It evaluates learning cadence, working memory load, and attentional stamina to optimize personal study habits.
 
@@ -24,8 +24,8 @@ This student cognitive learning assessment analyzes student resultsZPH_NR across
 | :--- | :--- | :--- |
 | **Mixed / indeterminate** | 30.8% | 77 |
 | **Engagement-supported / focused-like** | 18.8% | 47 |
-| **Fatigue-compatible EEG pattern** | 13.6% | 34 |
 | **Mixed / overlapping evidence** | 13.6% | 34 |
+| **Fatigue-compatible EEG pattern** | 13.6% | 34 |
 | **High cognitive-workload-like pattern** | 13.2% | 33 |
 | **Attention-instability / disengagement-like** | 10.0% | 25 |
 
@@ -182,7 +182,7 @@ For consistent reading performance, your engagement signal ideally stays above 0
 
 #### 🔍 Pure RAG Pedagogical Specification: Beta Band Power (BetaPower) `[Engine: local_neural_rag_synthesizer]`
 - **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
-  Spectral EEG analysis (Nora Hollenstein et al. (2018), Joerg F. Hipp et al. (2026), Alan T. Pope et al. (1995)) establishes Beta Band Power as a fundamental marker of neural synchronization. Alpha power (8–13 Hz) reflects sensory gating and wakeful rest; Beta power (13–30 Hz) indexes active problem-solving; and Theta power (4–8 Hz) correlates with working memory maintenance and mental fatigue (Klimesch, 1999; Pope et al., 1995).
+  Spectral EEG analysis (Nora Hollenstein et al. (2018), Joerg F. Hipp et al. (2026), Alea C. Skwara et al. (2022)) establishes Beta Band Power as a fundamental marker of neural synchronization. Alpha power (8–13 Hz) reflects sensory gating and wakeful rest; Beta power (13–30 Hz) indexes active problem-solving; and Theta power (4–8 Hz) correlates with working memory maintenance and mental fatigue (Klimesch, 1999; Pope et al., 1995).
 - **👤 2. How You Are Performing According To This Metric (CSV Review):**
   Your Beta Band Power averaged 2.540 µV² (stable at +1.2% relative to your baseline of 2.510 µV²). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #1 (a peak friction trial), your Beta Band Power reached 0.0 µV² with an extreme robust z-score of +0.00 SDs. The sentence read: "With his interest in race cars, he formed a second company, the Henry Ford Company.". Linguistic breakdown: 15 words, Grade Level 9.1 (FKGL), Reading Ease 56.3, and 20% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Beta Band Power instability. Your BetaPower remained relatively steady across varying levels of sentence difficulty.
 - **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #1 — 🟡 Outlier Friction):**
@@ -252,7 +252,7 @@ Effortless reading typically shows first fixation under 91.0 ms and total senten
 
 #### 🔍 Pure RAG Pedagogical Specification: Gaze Duration (GD) `[Engine: local_neural_rag_synthesizer]`
 - **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
-  In psycholinguistic research (Nora Hollenstein et al. (2018), Keith Rayner (1998), Cordelia Mühlenbeck et al. (2015)), Gaze Duration (GD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
+  In psycholinguistic research (Keith Rayner (1998), Chiara Jongerius et al. (2021), Cordelia Mühlenbeck et al. (2015)), Gaze Duration (GD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
 - **👤 2. How You Are Performing According To This Metric (CSV Review):**
   Your Gaze Duration averaged 142.895 ms (stable at +5.7% relative to your baseline of 135.184 ms). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #230 (a peak friction trial), your Gaze Duration reached 365.833 ms with an extreme robust z-score of +10.23 SDs. The sentence read: "Winthrop died at St. Briac Sur Mer, Ille-et-Vilaine, France.". Linguistic breakdown: 9 words, Grade Level 5.0 (FKGL), Reading Ease 75.5, and 11% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering Gaze Duration instability. On concise sentences (Grade Level ≤ 8.0), your GD averaged 157.9. On dense sentences (Grade Level ≥ 12.0 with >20% complex vocabulary), it shifted by -11.8% to 139.3. This confirms that processing friction was directly triggered by dense multi-clause syntax and technical vocabulary.
 - **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #230 — 🟡 Outlier Friction):**
@@ -268,7 +268,7 @@ Effortless reading typically shows first fixation under 91.0 ms and total senten
 
 #### 🔍 Pure RAG Pedagogical Specification: First Fixation Duration (FFD) `[Engine: local_neural_rag_synthesizer]`
 - **🎯 1. What This Metric Says (Scientific Literature Ground Truth):**
-  In psycholinguistic research (Olaf Dimigen et al. (2011), Nora Hollenstein et al. (2018), Keith Rayner (1998)), First Fixation Duration (FFD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
+  In psycholinguistic research (Nora Hollenstein et al. (2018), Olaf Dimigen et al. (2011), Keith Rayner (1998)), First Fixation Duration (FFD) captures early ocular dwell times during first-pass reading (Just & Carpenter, 1980; Rayner, 1998). Gaze Duration reflects lexical access, morphological parsing, and initial word identification before the eye saccades away. Elevated dwell times on individual words directly signal low word frequency, high length, or contextual unpredictability.
 - **👤 2. How You Are Performing According To This Metric (CSV Review):**
   Your First Fixation Duration averaged 110.768 ms (stable at +3.5% relative to your baseline of 107.040 ms). Your reading cadence maintained a steady homeostatic balance. Specifically on Sentence #108 (a peak friction trial), your First Fixation Duration reached 229.0 ms with an extreme robust z-score of +11.40 SDs. The sentence read: "He lived in Lichfield and Derby, England.". Linguistic breakdown: 7 words, Grade Level 5.7 (FKGL), Reading Ease 66.8, and 0% complex multi-syllabic words. The dense syntactic embedding and polysyllabic terms overwhelmed your working memory buffer, triggering First Fixation Duration instability. On simple sentences, your FFD averaged 120.029, shifting to 107.973 (-10.0%) on challenging sentences, confirming strong text-level sensitivity.
 - **⚠️ Diagnosed Peak Friction / Breakdown Trial (Sentence #108 — 🟡 Outlier Friction):**
@@ -491,10 +491,12 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 - **Siddarth Mohanty (2020)**. *Evaluating cognitive workload in an AR environment using pupil area responses*. Abstract. DOI: [10.32469/10355/111118](https://doi.org/10.32469/10355/111118)
 - **Tee Yi Wen et al. (2020)**. *Electroencephalogram (EEG) stress analysis on alpha/beta ratio and theta/beta ratio*. Abstract. DOI: [10.11591/ijeecs.v17.i1.pp175-182](https://doi.org/10.11591/ijeecs.v17.i1.pp175-182)
 - **Chiara Jongerius et al. (2021)**. *Eye-tracking analyses of physician face gaze patterns in consultations*. Abstract. DOI: [10.1038/s41598-021-99068-4](https://doi.org/10.1038/s41598-021-99068-4)
+- **Alea C. Skwara et al. (2022)**. *Shifting Baselines: Longitudinal Reductions in EEG Beta Band Power Characterize Resting Brain Activity with Intensive Meditation*. Abstract. DOI: [10.1007/s12671-022-01974-9](https://doi.org/10.1007/s12671-022-01974-9)
 - **James F. Cavanagh et al. (2022)**. *Frontal Midline Theta as a Model Specimen of Cortical Theta*. Abstract. DOI: [10.1093/oxfordhb/9780192898340.013.9](https://doi.org/10.1093/oxfordhb/9780192898340.013.9)
 - **Kyoungwon Baik et al. (2022)**. *Implication of EEG theta/alpha and theta/beta ratio in Alzheimer’s and Lewy body disease*. Abstract. DOI: [10.1038/s41598-022-21951-5](https://doi.org/10.1038/s41598-022-21951-5)
+- **Abdolvahed Narmashiri et al. (2023)**. *Paranormal believers show reduced resting EEG beta band oscillations and inhibitory control than skeptics*. Abstract. DOI: [10.1038/s41598-023-30457-7](https://doi.org/10.1038/s41598-023-30457-7)
 - **Marta Mondellini et al. (2023)**. *A Multimodal Approach Exploiting EEG to Investigate the Effects of VR Environment on Mental Workload*. Abstract. DOI: [10.1080/10447318.2023.2258017](https://doi.org/10.1080/10447318.2023.2258017)
-- **Narmashiri A et al. (2023)**. *Paranormal believers show reduced resting EEG beta band oscillations and inhibitory control than skeptics.*. Abstract. DOI: [10.1038/s41598-023-30457-7](https://doi.org/10.1038/s41598-023-30457-7)
+- **Nayeon Kim (2024)**. *Capturing Initial Gaze Attraction in Branded Spaces Through VR Eye-Tracking Technology*. Abstract. DOI: [10.1080/10447318.2024.2351717](https://doi.org/10.1080/10447318.2024.2351717)
 - **Man BKL et al. (2025)**. *Visual Speech Reduces Cognitive Effort as Measured by EEG Theta Power and Pupil Dilation.*. Abstract. DOI: [10.1523/eneuro.0288-25.2025](https://doi.org/10.1523/eneuro.0288-25.2025)
 - **Vincenzo Ronca et al. (2025)**. *A Multimodal Neurophysiological Approach to Evaluate Educational Contents in Terms of Cognitive Processes and Engagement*. Abstract. DOI: [10.3390/bioengineering12060597](https://doi.org/10.3390/bioengineering12060597)
 - **A J Paton (2026)**. *Attention Stability: Admissible Focus and Constraint Regulation in Cognitive Systems*. Abstract. DOI: [10.5281/zenodo.19042955](https://doi.org/10.5281/zenodo.19042955)
@@ -502,17 +504,17 @@ Step 3: Apply the 20-20-20 rule during every reading session: every 20 minutes, 
 - **Eunbyul Yang et al. (2026)**. *The impact of task complexity and self-regulated supports on cognitive load and emotional engagement through multimodal analysis in the metaverse learning environment*. Abstract. DOI: [10.3389/fpsyg.2026.1805065](https://doi.org/10.3389/fpsyg.2026.1805065)
 - **Ferreira DF et al. (2026)**. *Beyond visual comfort: comparing pupillometry and subjective measures of cognitive strain in workplace lighting.*. Abstract. DOI: [10.3389/fpubh.2026.1875100](https://doi.org/10.3389/fpubh.2026.1875100)
 - **Joerg F. Hipp et al. (2026)**. *Excess EEG beta-band oscillations in Dup15q syndrome correlate with clinical severity*. Abstract. DOI: [10.1038/s41398-026-04171-7](https://doi.org/10.1038/s41398-026-04171-7)
-- **Maia A et al. (2026)**. *Attentional variability as a cognitive marker of clinical activity in Crohn's disease.*. Abstract. DOI: [10.1093/crocol/otag099](https://doi.org/10.1093/crocol/otag099)
-- **Manjunath M et al. (2026)**. *Neural and cognitive correlates of adolescent anxiety: Widespread brain network alterations, increased control costs, and visuospatial processing deficits.*. Abstract. DOI: [10.1162/imag.a.1409](https://doi.org/10.1162/imag.a.1409)
 - **Mei X et al. (2026)**. *Dual Mechanisms of Impaired Visual Processing in Glaucoma: Insights From Resting-State and Task-Related EEG.*. Abstract. DOI: [10.1167/iovs.67.12.2](https://doi.org/10.1167/iovs.67.12.2)
 - **Mi D et al. (2026)**. *Resting-state frontal theta/beta ratio and psychological symptoms in college students: an EEG study.*. Abstract. DOI: [10.3389/fpsyt.2026.1834200](https://doi.org/10.3389/fpsyt.2026.1834200)
+- **Navas-León S et al. (2026)**. *Is easy-to-read easy for everyone? An eye-tracking study across the adult lifespan.*. Abstract. DOI: [10.3389/fnagi.2026.1916339](https://doi.org/10.3389/fnagi.2026.1916339)
 - **Navas-León S et al. (2026)**. *An Eye-Tracking Study on Text Accessibility and Comprehension in University Students.*. Abstract. DOI: [10.3390/bs16061041](https://doi.org/10.3390/bs16061041)
 - **S. Kudubayeva et al. (2026)**. *Unified Visual Synchrony: A Framework for Face-Gesture Coherence in Multimodal Human-AI Interaction*. Abstract. DOI: [10.3390/bdcc10030088](https://doi.org/10.3390/bdcc10030088)
-- **Sarimski R et al. (2026)**. *An Exploratory Study: What Can Eye-Movements Tell Us About Phonological Awareness in Children with Intellectual Disabilities?*. Abstract. DOI: [10.3390/jemr19050115](https://doi.org/10.3390/jemr19050115)
+- **Shan Q et al. (2026)**. *Brain-computer interfaces for neurodegenerative diseases: A comprehensive review of closed-loop systems from diagnosis to neural rehabilitation.*. Abstract. DOI: [10.1016/j.isci.2026.118073](https://doi.org/10.1016/j.isci.2026.118073)
 - **Strzelczyk D et al. (2026)**. *Theta-Beta Ratio in Attention Deficit Hyperactivity Disorder: A Multiverse Analysis*. Abstract. DOI: [10.64898/2026.01.08.26343676](https://doi.org/10.64898/2026.01.08.26343676)
 - **Strzelczyk D et al. (2026)**. *Theta beta ratio in attention deficit hyperactivity disorder using a multiverse analysis.*. Abstract. DOI: [10.7554/elife.111114](https://doi.org/10.7554/elife.111114)
 - **Sun H et al. (2026)**. *ReMind: A Retrospective Self-Report Paradigm for Studying Mind-Wandering Onset During Reading*. Abstract. DOI: [10.64898/2026.05.14.725227](https://doi.org/10.64898/2026.05.14.725227)
 - **Sun H et al. (2026)**. *Brain-Language Alignment During Naturalistic Reading and Its Disruption by Mind-Wandering*. Abstract. DOI: [10.64898/2026.08.14.744875](https://doi.org/10.64898/2026.08.14.744875)
 - **Xu Y et al. (2026)**. *Developmental variation in resting-state EEG spectral correlates of response inhibition in children and adolescents.*. Abstract. DOI: [10.1016/j.dcn.2026.101834](https://doi.org/10.1016/j.dcn.2026.101834)
 - **Zhang J et al. (2026)**. *Insights into the neural mechanisms supporting cognitive stability and flexibility from human intracranial electroencephalography.*. Abstract. DOI: [10.1016/j.neubiorev.2026.106872](https://doi.org/10.1016/j.neubiorev.2026.106872)
+- **Zhou Y et al. (2026)**. *Continuous performance tests in the assessment of children with attention-deficit/hyperactivity disorder: a narrative review.*. Abstract. DOI: [10.3389/fnins.2026.1962306](https://doi.org/10.3389/fnins.2026.1962306)
 - **Zou F et al. (2026)**. *Resting frontal alpha asymmetry is associated with rejection sensitivity beyond anxiety and depressive symptoms in young adults.*. Abstract. DOI: [10.1016/j.biopsycho.2026.109376](https://doi.org/10.1016/j.biopsycho.2026.109376)
