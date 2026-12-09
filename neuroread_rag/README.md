@@ -1,5 +1,7 @@
 # 🧠 NeuroRead RAG (v2.0): Research-Grounded Cognitive Reading Analytics
 
+> For the complete project documentation—including full system architecture, mathematical formulas, ML clustering benchmarks (K-Means vs. Fuzzy C-Means vs. GMM), S-RAG internals, and scientific limitations from `ML_Report_Group5.pdf`—see the root **[README.md](../README.md)**.
+
 A scientific, multi-modal Retrieval-Augmented Generation (RAG) platform and deterministic physiological analytics engine designed for the Zurich Cognitive Language Processing Corpus (ZuCo 1.0; simultaneous 128-channel EEG and eye-tracking).
 
 ---
@@ -67,16 +69,21 @@ EEG-To-Text/
 
 ### 1. Run All Tests
 ```bash
-.venv/bin/python -m unittest discover neuroread_rag/tests/
+python -m unittest discover neuroread_rag/tests
 ```
 
 ### 2. Run End-to-End Pipeline
 ```bash
-.venv/bin/python -m neuroread_rag.run_all
+python neuroread_rag/run_all.py
 ```
 
-### 3. Launch Interactive Dashboard
+### 3. Generate Reports (HTML, Markdown, JSON)
 ```bash
-.venv/bin/python -m neuroread_rag.server --port 8000
+python -m neuroread_rag.main --generate-report
 ```
-Open `http://localhost:8000` in your web browser.
+
+### 4. Launch Interactive Dashboard
+```bash
+python -m neuroread_rag.main --server --port 8080
+```
+Open `http://127.0.0.1:8080` in your web browser.
