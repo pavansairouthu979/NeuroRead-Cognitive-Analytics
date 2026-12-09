@@ -19,7 +19,7 @@ from sklearn.metrics import silhouette_score
 from sklearn.mixture import GaussianMixture
 from sklearn.preprocessing import StandardScaler
 
-BASE_DIR = Path(__file__).resolve().parent.parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent.parent
 REPORTS_DIR = BASE_DIR / "reports"
 ARTIFACTS_DIR = BASE_DIR / "neuroread_rag" / "artifacts"
 FIGURES_DIR = BASE_DIR / "figures"

@@ -7,11 +7,19 @@ import sys
 import time
 from pathlib import Path
 
+# Enable running directly as python neuroread_rag/run_all.py
+_pkg_parent = Path(__file__).resolve().parent.parent
+if str(_pkg_parent) not in sys.path:
+    sys.path.insert(0, str(_pkg_parent))
+
 from neuroread_rag.utils.seeds import set_seed
 from neuroread_rag.participant_analysis.residualize import ConfoundResidualizer, plot_residualization_diagnostic
 from neuroread_rag.participant_analysis.sentence_comparator import SentenceComparator
 from neuroread_rag.validation.predictive_models import ModelValidator
-from neuroread_rag.cluster_machine_learning.cluster_rework import ClusterReworkPipeline
+try:
+    from neuroread_rag.cluster_machine_learning.cluster_rework import ClusterReworkPipeline
+except ModuleNotFoundError:
+    from neuroread_rag.cluster_machine_learning.archive.cluster_rework import ClusterReworkPipeline
 
 
 def run_pipeline() -> None:
