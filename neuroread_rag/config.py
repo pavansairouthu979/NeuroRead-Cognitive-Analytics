@@ -153,10 +153,28 @@ def list_zuco_tasks() -> List[Dict[str, Any]]:
     return sorted(tasks, key=task_sort)
 
 
+def resolve_csv_path(path: Any) -> Path:
+    """Resolve Windows text symlinks to the real CSV target."""
+    if path is None:
+        return path
+    p = Path(path)
+    if p.exists() and p.is_file() and p.stat().st_size < 300:
+        try:
+            content = p.read_text(encoding="utf-8").strip()
+            if content.endswith(".csv"):
+                target = (p.parent / content).resolve()
+                if target.exists():
+                    return target
+        except Exception:
+            pass
+    return p
+
+
 def set_active_participant_csv(csv_path: Path) -> None:
     """Save the path to the most recently analyzed participant CSV."""
+    resolved = resolve_csv_path(Path(csv_path))
     try:
-        LATEST_PARTICIPANT_FILE.write_text(str(Path(csv_path).resolve()), encoding="utf-8")
+        LATEST_PARTICIPANT_FILE.write_text(str(resolved.resolve()), encoding="utf-8")
     except Exception:
         pass
 
@@ -173,16 +191,20 @@ def get_active_participant_csv() -> Path:
     if LATEST_PARTICIPANT_FILE.exists():
         try:
             saved_str = LATEST_PARTICIPANT_FILE.read_text(encoding="utf-8").strip()
-            saved_path = Path(saved_str)
-            if saved_path.exists():
+            saved_path = resolve_csv_path(Path(saved_str))
+            if saved_path.exists() and saved_path.stat().st_size > 300:
                 return saved_path
         except Exception:
             pass
 
     # Check for CSVs in PRECOMPUTED_CSVS_DIR
     if PRECOMPUTED_CSVS_DIR.exists():
+        precomputed_csvs = [
+            resolve_csv_path(p) for p in PRECOMPUTED_CSVS_DIR.rglob("*.csv")
+            if p.name.startswith("features_") or p.stat().st_size > 300
+        ]
         precomputed_csvs = sorted(
-            PRECOMPUTED_CSVS_DIR.rglob("*.csv"),
+            [p for p in precomputed_csvs if p.exists() and p.stat().st_size > 300],
             key=lambda p: p.stat().st_mtime,
             reverse=True
         )
@@ -191,8 +213,12 @@ def get_active_participant_csv() -> Path:
 
     # Check for recent CSVs in dedicated CSV_DIR
     if CSV_DIR.exists():
+        recent_csvs = [
+            resolve_csv_path(p) for p in CSV_DIR.glob("*.csv")
+            if p.stat().st_size > 300
+        ]
         recent_csvs = sorted(
-            CSV_DIR.glob("*.csv"),
+            recent_csvs,
             key=lambda p: p.stat().st_mtime,
             reverse=True
         )
@@ -200,18 +226,22 @@ def get_active_participant_csv() -> Path:
             return recent_csvs[0]
 
     # Check for recent *_features.csv in OUTPUT_DIR
+    recent_features = [
+        resolve_csv_path(p) for p in OUTPUT_DIR.glob("*_features.csv")
+        if p.stat().st_size > 300
+    ]
     recent_features = sorted(
-        OUTPUT_DIR.glob("*_features.csv"),
+        recent_features,
         key=lambda p: p.stat().st_mtime,
         reverse=True
     )
     if recent_features:
         return recent_features[0]
 
-    if DEFAULT_PROFILE_CSV.exists():
-        return DEFAULT_PROFILE_CSV
-    if FALLBACK_PREDICTIONS_CSV.exists():
-        return FALLBACK_PREDICTIONS_CSV
+    if DEFAULT_PROFILE_CSV.exists() and DEFAULT_PROFILE_CSV.stat().st_size > 300:
+        return resolve_csv_path(DEFAULT_PROFILE_CSV)
+    if FALLBACK_PREDICTIONS_CSV.exists() and FALLBACK_PREDICTIONS_CSV.stat().st_size > 300:
+        return resolve_csv_path(FALLBACK_PREDICTIONS_CSV)
 
     raise FileNotFoundError("No participant CSV or features file found.")
 
@@ -232,24 +262,32 @@ def find_participant_csv(identifier: str) -> Optional[Path]:
         for f in sorted(PRECOMPUTED_CSVS_DIR.rglob("*.csv")):
             stem_lower = f.stem.lower()
             if clean_id == stem_lower or clean_id == stem_lower.replace("features_", ""):
-                return f
+                resolved = resolve_csv_path(f)
+                if resolved.exists() and resolved.stat().st_size > 300:
+                    return resolved
         # Substring match
         for f in sorted(PRECOMPUTED_CSVS_DIR.rglob("*.csv")):
             if clean_id in f.stem.lower():
-                return f
+                resolved = resolve_csv_path(f)
+                if resolved.exists() and resolved.stat().st_size > 300:
+                    return resolved
 
     # 2. Search in dedicated CSV_DIR
     if CSV_DIR.exists():
         for f in sorted(CSV_DIR.glob("*.csv"), key=lambda p: p.stat().st_mtime, reverse=True):
             f_stem_lower = f.stem.lower()
             if clean_id in f_stem_lower:
-                return f
+                resolved = resolve_csv_path(f)
+                if resolved.exists() and resolved.stat().st_size > 300:
+                    return resolved
 
     # 3. Search in OUTPUT_DIR
     for f in sorted(OUTPUT_DIR.glob("*.csv"), key=lambda p: p.stat().st_mtime, reverse=True):
         f_stem_lower = f.stem.lower()
         if clean_id in f_stem_lower:
-            return f
+            resolved = resolve_csv_path(f)
+            if resolved.exists() and resolved.stat().st_size > 300:
+                return resolved
 
     return None
 

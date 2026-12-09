@@ -22,7 +22,8 @@ from neuroread_rag.config import (
     CLUSTER_INTERPRETATION_CSV,
     OUTPUT_DIR,
     get_active_participant_csv,
-    set_active_participant_csv
+    set_active_participant_csv,
+    resolve_csv_path
 )
 from neuroread_rag.participant_analysis.data_models import (
     MetricSummary,
@@ -57,9 +58,9 @@ class ParticipantAnalyzer:
 
     def __init__(self, csv_path: Optional[Path] = None):
         if csv_path is not None:
-            self.csv_path = Path(csv_path).resolve()
+            self.csv_path = resolve_csv_path(Path(csv_path).resolve())
         else:
-            self.csv_path = get_active_participant_csv()
+            self.csv_path = resolve_csv_path(get_active_participant_csv())
 
         if not self.csv_path.exists():
             raise FileNotFoundError(f"Participant CSV not found at: {self.csv_path}")
