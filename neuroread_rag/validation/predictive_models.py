@@ -334,17 +334,28 @@ class ModelValidator:
         fatigue_fit = fit_piecewise_fatigue_changepoint(t_mins, df["EEI_rz"].values)
 
         # External Comprehension Error evaluation
-        cq_mask = df["comprehension_error"].notna()
+        cq_mask = df["comprehension_error"].notna() if "comprehension_error" in df.columns else pd.Series(False, index=df.index)
         df_cq = df[cq_mask].copy()
-        y_cq = df_cq["comprehension_error"].values.astype(int)
-        cq_feats = ["EEI_rz", "theta_fm_rz", "PupilSize_rz", "FFD_rz", "total_surprisal"]
-        X_cq_s = StandardScaler().fit_transform(SimpleImputer(strategy="median").fit_transform(df_cq[cq_feats].values))
-        
-        clf_cq = LogisticRegression(class_weight="balanced", max_iter=1000, random_state=42)
-        clf_cq.fit(X_cq_s, y_cq)
-        cq_probs = clf_cq.predict_proba(X_cq_s)[:, 1]
-        cq_preds = clf_cq.predict(X_cq_s)
-        cq_ci = bootstrap_metric_ci(y_cq, cq_probs, cq_preds, n_bootstraps=500)
+        if len(df_cq) > 0 and len(df_cq["comprehension_error"].unique()) > 1:
+            y_cq = df_cq["comprehension_error"].values.astype(int)
+            cq_feats = ["EEI_rz", "theta_fm_rz", "PupilSize_rz", "FFD_rz", "total_surprisal"]
+            X_cq_s = StandardScaler().fit_transform(SimpleImputer(strategy="median").fit_transform(df_cq[cq_feats].values))
+            
+            clf_cq = LogisticRegression(class_weight="balanced", max_iter=1000, random_state=42)
+            clf_cq.fit(X_cq_s, y_cq)
+            cq_probs = clf_cq.predict_proba(X_cq_s)[:, 1]
+            cq_preds = clf_cq.predict(X_cq_s)
+            cq_ci = bootstrap_metric_ci(y_cq, cq_probs, cq_preds, n_bootstraps=500)
+            cq_ci["n_samples"] = len(df_cq)
+        else:
+            cq_ci = {
+                "auroc": (0.0, 0.0, 0.0),
+                "prauc": (0.0, 0.0, 0.0),
+                "bal_acc": (0.0, 0.0, 0.0),
+                "brier": 0.0,
+                "n_samples": len(df_cq),
+                "note": "No external comprehension questions available in local dataset",
+            }
 
         # Generate reports/validation_report.md
         val_report_path = REPORTS_DIR / "validation_report.md"
