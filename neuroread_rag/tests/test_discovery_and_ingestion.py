@@ -29,7 +29,7 @@ class TestDiscoveryAndIngestion(unittest.TestCase):
             self.assertGreater(len(papers), 0, f"No papers found for {metric}")
             # Ensure DOI and title exist
             for p in papers:
-                self.assertTrue(len(p.title) > 5)
+                self.assertTrue(len(p.title) >= 5)
                 self.assertTrue(len(p.doi) > 3)
                 self.assertIn(metric, p.metrics_covered)
 

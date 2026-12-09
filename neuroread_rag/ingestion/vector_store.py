@@ -37,39 +37,42 @@ class HybridVectorStore:
 
     def _init_db(self) -> None:
         """Initialize SQLite tables for papers, chunks, and metadata."""
-        with sqlite3.connect(self.db_path) as conn:
-            conn.execute("""
-                CREATE TABLE IF NOT EXISTS papers (
-                    paper_id TEXT PRIMARY KEY,
-                    title TEXT NOT NULL,
-                    authors TEXT,
-                    year INTEGER,
-                    venue TEXT,
-                    doi TEXT,
-                    abstract TEXT,
-                    url TEXT,
-                    citation_count INTEGER,
-                    sources TEXT,
-                    metrics_covered TEXT,
-                    is_open_access INTEGER
-                )
-            """)
-            conn.execute("""
-                CREATE TABLE IF NOT EXISTS chunks (
-                    chunk_id TEXT PRIMARY KEY,
-                    paper_id TEXT,
-                    paper_title TEXT,
-                    doi TEXT,
-                    year INTEGER,
-                    authors_short TEXT,
-                    section_name TEXT,
-                    content TEXT,
-                    metrics_tagged TEXT,
-                    evidence_type TEXT,
-                    FOREIGN KEY(paper_id) REFERENCES papers(paper_id)
-                )
-            """)
-            conn.commit()
+        conn = sqlite3.connect(self.db_path)
+        try:
+            with conn:
+                conn.execute("""
+                    CREATE TABLE IF NOT EXISTS papers (
+                        paper_id TEXT PRIMARY KEY,
+                        title TEXT NOT NULL,
+                        authors TEXT,
+                        year INTEGER,
+                        venue TEXT,
+                        doi TEXT,
+                        abstract TEXT,
+                        url TEXT,
+                        citation_count INTEGER,
+                        sources TEXT,
+                        metrics_covered TEXT,
+                        is_open_access INTEGER
+                    )
+                """)
+                conn.execute("""
+                    CREATE TABLE IF NOT EXISTS chunks (
+                        chunk_id TEXT PRIMARY KEY,
+                        paper_id TEXT,
+                        paper_title TEXT,
+                        doi TEXT,
+                        year INTEGER,
+                        authors_short TEXT,
+                        section_name TEXT,
+                        content TEXT,
+                        metrics_tagged TEXT,
+                        evidence_type TEXT,
+                        FOREIGN KEY(paper_id) REFERENCES papers(paper_id)
+                    )
+                """)
+        finally:
+            conn.close()
 
     @staticmethod
     def tokenize(text: str) -> List[str]:
@@ -78,38 +81,44 @@ class HybridVectorStore:
 
     def index_papers(self, papers: List[PaperMetadata], chunks: List[ResearchChunk]) -> None:
         """Save papers and chunks to SQLite and build in-memory BM25 + dense index."""
-        with sqlite3.connect(self.db_path) as conn:
-            for p in papers:
-                conn.execute("""
-                    INSERT OR REPLACE INTO papers 
-                    (paper_id, title, authors, year, venue, doi, abstract, url, citation_count, sources, metrics_covered, is_open_access)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                """, (
-                    p.paper_id, p.title, json.dumps(p.authors), p.year, p.venue, p.doi,
-                    p.abstract, p.url, p.citation_count, json.dumps(p.sources),
-                    json.dumps(p.metrics_covered), 1 if p.is_open_access else 0
-                ))
+        conn = sqlite3.connect(self.db_path)
+        try:
+            with conn:
+                for p in papers:
+                    conn.execute("""
+                        INSERT OR REPLACE INTO papers 
+                        (paper_id, title, authors, year, venue, doi, abstract, url, citation_count, sources, metrics_covered, is_open_access)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """, (
+                        p.paper_id, p.title, json.dumps(p.authors), p.year, p.venue, p.doi,
+                        p.abstract, p.url, p.citation_count, json.dumps(p.sources),
+                        json.dumps(p.metrics_covered), 1 if p.is_open_access else 0
+                    ))
 
-            for c in chunks:
-                conn.execute("""
-                    INSERT OR REPLACE INTO chunks
-                    (chunk_id, paper_id, paper_title, doi, year, authors_short, section_name, content, metrics_tagged, evidence_type)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                """, (
-                    c.chunk_id, c.paper_id, c.paper_title, c.doi, c.year, c.authors_short,
-                    c.section_name, c.content, json.dumps(c.metrics_tagged), c.evidence_type
-                ))
-            conn.commit()
+                for c in chunks:
+                    conn.execute("""
+                        INSERT OR REPLACE INTO chunks
+                        (chunk_id, paper_id, paper_title, doi, year, authors_short, section_name, content, metrics_tagged, evidence_type)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """, (
+                        c.chunk_id, c.paper_id, c.paper_title, c.doi, c.year, c.authors_short,
+                        c.section_name, c.content, json.dumps(c.metrics_tagged), c.evidence_type
+                    ))
+        finally:
+            conn.close()
 
         self.load_from_db()
 
     def load_from_db(self) -> None:
         """Load stored chunks and construct the BM25 and vector indices."""
-        with sqlite3.connect(self.db_path) as conn:
+        conn = sqlite3.connect(self.db_path)
+        try:
             conn.row_factory = sqlite3.Row
             cursor = conn.cursor()
             cursor.execute("SELECT * FROM chunks")
             rows = cursor.fetchall()
+        finally:
+            conn.close()
 
         self.chunks = []
         self.corpus_terms = []
